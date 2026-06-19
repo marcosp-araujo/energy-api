@@ -1,20 +1,18 @@
 [project]
 name = "energy-api"
 version = "0.1.0"
-requires-python = "==3.12.10"
+requires-python = ">=3.12"
 dependencies = [
     "deltalake>=1.6.0",
     "entsoe-py>=0.8.0",
     "pandas>=3.0.3",
-    "psycopg2>=2.9.12",
     "python-dotenv>=1.2.2",
-    "sqlalchemy>=2.0.50",
+    "pyarrow>=14.0.0"
 ]
 
 [dependency-groups]
 dev = [
     "ipykernel>=7.2.0",
     "nbformat>=4.2.0",
-    "plotly>=6.8.0",
-    "pyarrow>=14.0.0",
+    "plotly>=6.8.0"
 ]

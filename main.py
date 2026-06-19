@@ -24,3 +24,7 @@ if __name__ == "__main__":
                           table_name=table_name,
                           mode="append")
     
+
+    #%%
+
+
