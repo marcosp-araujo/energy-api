@@ -1,0 +1,12 @@
+# Ignore files
+.env
+
+# Ignore data files, but not the directory itself
+data/*
+!data/*.*
+
+# Ignore virtual environment and cache files
+documents/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
