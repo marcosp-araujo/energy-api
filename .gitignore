@@ -10,4 +10,3 @@ documents/
 .venv/
 __pycache__/
 .ipynb_checkpoints/
-db_handle/
